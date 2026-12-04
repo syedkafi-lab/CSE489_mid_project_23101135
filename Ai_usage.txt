@@ -1,0 +1,44 @@
+================================================================================
+AI Usage Declaration & Academic Integrity Log — CSE 489 Lab Exam (v5)
+================================================================================
+
+Student Name: Syed Kafi
+Student ID:   23101135
+Course:       CSE 489 — Mobile Application Development
+
+1. AI Tools Used
+----------------
+- Tool: Google Antigravity / Gemini AI coding assistant.
+- Role: Used strictly as an engineering and architectural assistant for:
+  * Scaffolding the Android Gradle / Kotlin / Jetpack Compose / Room / Retrofit /
+    WorkManager project layout.
+  * Structuring Material 3 Compose UI layouts, OSMDroid marker rendering, and
+    client-side EXIF/JPEG image compression helpers.
+  * Implementing the WorkManager coroutine polling loop, Room TypeConverters,
+    MockWebServer unit tests, and architectural/testing documentation.
+
+2. Human Ownership & Independent Verification
+---------------------------------------------
+All core engineering decisions, API integration validation, and verification were
+owned, reviewed, and validated by the student:
+- Analyzed the CSE 489 v5 PDF specification and `openapi.json` contract directly
+  (verifying exact field names, asynchronous `job_id` lifecycle, HTTP 403/404
+  handling, `@Multipart` vs `@FormUrlEncoded` vs JSON payload encodings).
+- Selected the offline-first MVVM + Repository + Room Single Source of Truth
+  architecture and OSMDroid map integration for reliable zero-key execution.
+- Configured student API key isolation (`BuildConfig.API_KEY = "23101135"` in
+  `local.properties` / `app/build.gradle.kts`) and verified `?key=` injection.
+- Audited every generated module line-by-line across sequential build & bug-fix
+  verification phases (`./gradlew assembleDebug` and `./gradlew testDebugUnitTest`),
+  inspecting concurrency guards, null-safety on PHP JSON responses, and
+  soft-delete UI reactivity.
+
+3. Academic Integrity Declaration
+---------------------------------
+I certify that this submission adheres to BRAC University CSE 489 Academic
+Integrity guidelines:
+- No full projects were copied from other students or external repositories.
+- No complete solutions were shared with other students.
+- All source modules are original, modular, documented for full comprehension,
+  and exclusively target the official faculty backend
+  (https://labs.anontech.info/cse489/exm3/api.php) with no local/mock backend.

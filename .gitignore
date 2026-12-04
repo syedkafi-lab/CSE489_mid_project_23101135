@@ -1,0 +1,30 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Gradle / Build artifacts (Mandatory: keep app/ clean of build/ for submission)
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Local configuration (contains machine-specific SDK path; API key defaults safely in build.gradle.kts)
+local.properties
+
+# Android Studio / IntelliJ IDE files
+*.iml
+.idea/
+gradle/gradle-daemon-jvm.properties
+
+# Log & OS files
+*.log
+.DS_Store
+Thumbs.db
+captures/
+
+# Original exam handout / API spec reference files (keep locally, exclude from submission repo)
+API_Reference.html
+CSE_489_Lab_Exam_v5.pdf
+openapi.json
